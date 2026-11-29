@@ -1,0 +1,23 @@
+{
+  "modmenu.nameTranslation.chainbreak": "ChainBreak",
+  "modmenu.summaryTranslation.chainbreak": "Đào chuỗi khối tương đương tốn độ bền 1 khối kèm Auto Tool.",
+  "modmenu.descriptionTranslation.chainbreak": "Đào chuỗi toàn bộ khối tương đương xung quanh (128-512 khối), chỉ tốn độ bền 1 khối, tích hợp Auto Tool.",
+
+  "chainbreak.config.title": "Cài Đặt ChainBreak",
+  "chainbreak.config.section.auto_tool": "Auto Tool",
+  "chainbreak.config.on": "BẬT",
+  "chainbreak.config.off": "TẮT",
+  "chainbreak.config.enabled": "Đào chuỗi: %s",
+  "chainbreak.config.coalesce": "Gộp đồ: %s",
+  "chainbreak.config.max_blocks": "Giới hạn: %s khối",
+  "chainbreak.config.limit_label": "Số khối:",
+  "chainbreak.config.activation": "Kích hoạt: %s",
+  "chainbreak.config.activation.always_except_sneak": "Luôn bật (Shift = 1)",
+  "chainbreak.config.activation.always": "Luôn bật",
+  "chainbreak.config.activation.only_when_sneaking": "Chỉ giữ Shift",
+  "chainbreak.config.auto_tool": "Auto Tool: %s",
+  "chainbreak.config.prefer_shears": "Ưu tiên kéo: %s",
+  "chainbreak.config.search_inv": "Tìm túi đồ: %s",
+  "chainbreak.config.return_slot": "Trả ô cũ: %s",
+  "chainbreak.config.reset": "Mặc định"
+}

@@ -1,0 +1,23 @@
+{
+  "modmenu.nameTranslation.chainbreak": "ChainBreak",
+  "modmenu.summaryTranslation.chainbreak": "Chain-mine matching blocks at 1-block durability cost with Auto Tool.",
+  "modmenu.descriptionTranslation.chainbreak": "Chain-mine connected matching blocks (128-512 limit) at 1-block durability cost, with built-in Auto Tool.",
+
+  "chainbreak.config.title": "ChainBreak Settings",
+  "chainbreak.config.section.auto_tool": "Auto Tool",
+  "chainbreak.config.on": "ON",
+  "chainbreak.config.off": "OFF",
+  "chainbreak.config.enabled": "Chain Mine: %s",
+  "chainbreak.config.coalesce": "Group Drops: %s",
+  "chainbreak.config.max_blocks": "Max Blocks: %s",
+  "chainbreak.config.limit_label": "Limit:",
+  "chainbreak.config.activation": "Trigger: %s",
+  "chainbreak.config.activation.always_except_sneak": "Always (Sneak = 1)",
+  "chainbreak.config.activation.always": "Always",
+  "chainbreak.config.activation.only_when_sneaking": "Sneak Only",
+  "chainbreak.config.auto_tool": "Auto Tool: %s",
+  "chainbreak.config.prefer_shears": "Prefer Shears: %s",
+  "chainbreak.config.search_inv": "Search Inv: %s",
+  "chainbreak.config.return_slot": "Return Slot: %s",
+  "chainbreak.config.reset": "Reset"
+}
